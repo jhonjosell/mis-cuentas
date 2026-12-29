@@ -1,0 +1,16 @@
+MIS CUENTAS PREMIUM V6 — ARCHIVOS PARA GITHUB PAGES
+
+1. Descomprime el ZIP.
+2. Abre tu repositorio jhonjosell/mis-cuentas en GitHub.
+3. Sube los archivos index.html, wallet.svg, manifest.webmanifest,
+   icon-192.png, icon-512.png y sw.js en la RAÍZ del repositorio.
+4. Confirma los cambios en la rama publicada por GitHub Pages.
+5. En iPhone abre https://jhonjosell.github.io/mis-cuentas/?v=6
+   y recarga Safari. Si sigues viendo la versión anterior, elimina
+   el icono de pantalla de inicio y vuelve a añadirlo desde Safari.
+
+Este ZIP está construido a partir de una COPIA ANTERIOR del proyecto,
+por falta de escritura en GitHub. No es una actualización directa del
+index.html actual de GitHub. Antes de sustituir, exporta respaldo de
+tus datos y revisa las funciones.
+Los datos locales permanecen en el navegador donde fueron guardados.
