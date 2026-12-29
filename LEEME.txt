@@ -1,16 +1,22 @@
-MIS CUENTAS PREMIUM V6 — ARCHIVOS PARA GITHUB PAGES
+MIS CUENTAS PREMIUM V8 — EDICIÓN MEJORADA (GITHUB PAGES)
 
-1. Descomprime el ZIP.
-2. Abre tu repositorio jhonjosell/mis-cuentas en GitHub.
-3. Sube los archivos index.html, wallet.svg, manifest.webmanifest,
-   icon-192.png, icon-512.png y sw.js en la RAÍZ del repositorio.
-4. Confirma los cambios en la rama publicada por GitHub Pages.
-5. En iPhone abre https://jhonjosell.github.io/mis-cuentas/?v=6
-   y recarga Safari. Si sigues viendo la versión anterior, elimina
-   el icono de pantalla de inicio y vuelve a añadirlo desde Safari.
+Esta edición mejora la V6 y se entrega como una versión candidata para pruebas, no como una actualización confirmada en GitHub.
 
-Este ZIP está construido a partir de una COPIA ANTERIOR del proyecto,
-por falta de escritura en GitHub. No es una actualización directa del
-index.html actual de GitHub. Antes de sustituir, exporta respaldo de
-tus datos y revisa las funciones.
-Los datos locales permanecen en el navegador donde fueron guardados.
+CAMBIOS
+- Inicio financiero con cartera, balance real y estadísticas.
+- Navegación inferior Inicio, Cuentas, +, Metas, Más.
+- Acceso funcional a agenda, préstamos, conversor, metas y ajustes.
+- Formulario móvil: fecha debajo de cantidad.
+- Personas: renombrar, archivar o eliminar si no tienen historial.
+- Saludo editable, pagos próximos, iconos contextuales para metas y servicios.
+- Almacenamiento local; no se sincroniza entre dispositivos.
+
+PUBLICACIÓN
+1. Antes de actualizar: Ajustes -> Exportar copia en la web actual. Guarda el JSON.
+2. Descomprime ZIP y sube TODOS los archivos dentro del ZIP a la raíz de jhonjosell/mis-cuentas, reemplazando index.html y otros archivos con mismo nombre.
+3. Asegúrate de que la fuente de GitHub Pages apunte a la rama/carpeta que actualizaste.
+4. Abre https://jhonjosell.github.io/mis-cuentas/?v=8 en Safari y comprueba ingreso, gasto, persona, préstamo, calendario y metas.
+5. Si ves la versión vieja, actualiza Safari y vuelve a añadir la web a inicio.
+
+IMPORTANTE
+Esta versión se creó desde el paquete V6 local, no desde la última revisión de GitHub (no se concedió permiso de escritura). Compara funciones antes de sobrescribir una versión más nueva. No existe servidor de sincronización ni notificaciones push.
