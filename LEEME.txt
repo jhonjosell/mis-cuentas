@@ -1,16 +1,24 @@
-MIS CUENTAS PREMIUM V9.2
+MIS CUENTAS PREMIUM — EDICIÓN REDISEÑADA SEGÚN REFERENCIA
 
-Incluye páginas funcionales de Presupuestos, Suscripciones, Informes,
-Préstamos, Metas, Calendario, Movimientos y Divisas. Corrige el acceso
-a Calendario, que faltaba en la lista de secciones mostradas por el código.
+QUÉ INCLUYE
+- Pantalla de inicio con coronita y logo MC, saludo y campana.
+- Cartera del saldo total, ingresos, gastos, ahorros, pagos con logos, metas con iconos y cinco botones de navegación.
+- Menú Más con diez pantallas reales: Movimientos, Presupuestos, Ahorros y Metas, Pagos y Suscripciones, Préstamos, Calendario Financiero, Conversor, Reportes, Herramientas y Configuración.
+- Préstamos con interés único, altas de personas, edición, archivo e historial.
+- Datos guardados localmente en el mismo origen donde se publica la web.
 
-1. Exporta una copia de seguridad antes de reemplazar.
-2. Extrae el ZIP y sube los archivos SUELTOS a la raíz del repositorio.
-3. En GitHub Pages actualiza y abre ?v=9.2.
-4. Para confirmar en iPhone, recarga Safari y revisa los formularios.
+PUBLICAR EN GITHUB PAGES
+1) En la versión actual de la app, entra en Más > Configuración > Descargar copia de seguridad si tienes datos que conservar.
+2) Descomprime este archivo. NO subas el ZIP sin extraer.
+3) En el repositorio jhonjosell/mis-cuentas, sustituye en la RAÍZ estos archivos:
+   index.html, app.js, sw.js, manifest.webmanifest, icon-192.png, icon-512.png.
+4) Confirma los cambios y comprueba que la rama publicada en GitHub Pages contiene estos archivos.
+5) Abre https://jhonjosell.github.io/mis-cuentas/?revision=redisenada
+6) Si iOS sigue enseñando la versión anterior, prueba una pestaña de Safari nueva; si instalaste la web en pantalla de inicio, elimínala y vuelve a instalarla cuando se actualice.
 
-Los presupuestos y las suscripciones se guardan SOLO EN ESE NAVEGADOR.
-No se sincronizan entre dispositivos. Los recordatorios de suscripción
-NO realizan cargos ni generan gastos de forma automática.
-No es una versión comercial lista para App Store ni tiene autenticación.
-No sustituye una auditoría ni las pruebas en un iPhone real.
+IMPORTANTE
+- Los ejemplos de importes e imágenes de referencia NO son transacciones reales. Solo aparecen los datos que hayas introducido.
+- El acceso no lleva cuentas de usuario, servidor ni sincronización en la nube.
+- Tus datos financieros son locales al navegador; exporta copias de seguridad.
+- No se ha modificado automáticamente ningún repositorio en GitHub.
+- Pruebas hechas en navegador con pantalla móvil simulada; es recomendable comprobar también Safari de iPhone después de la publicación.
